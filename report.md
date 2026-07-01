@@ -4,6 +4,7 @@ This report summarizes the creation of a public repository to organically promot
 
 ## Deliverables
 - **Public Repository**: [https://github.com/codeboost-tr/runx-guide](https://github.com/codeboost-tr/runx-guide)
+- **Raw README (Guide Content)**: [https://raw.githubusercontent.com/codeboost-tr/runx-guide/main/README.md](https://raw.githubusercontent.com/codeboost-tr/runx-guide/main/README.md)
 - **Content**: A detailed guide on governed execution, AI agents, and sandboxing, featuring how `runx` solves these challenges.
 - **Links Included**: Both `https://runx.ai` and `https://github.com/runxhq/runx` are prominently featured and contextualized.
 
